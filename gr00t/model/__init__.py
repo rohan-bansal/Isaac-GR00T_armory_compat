@@ -16,4 +16,4 @@
 # Import the model implementation to register Gr00tN1d7 with Transformers without
 # importing the training pipeline and its dataset dependencies.
 from .gr00t_n1d7.gr00t_n1d7 import Gr00tN1d7  # noqa: F401
-from .registry import MODEL_REGISTRY
+from .registry import MODEL_REGISTRY as MODEL_REGISTRY
