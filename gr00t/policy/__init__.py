@@ -13,12 +13,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-from .gr00t_policy import Gr00tPolicy
-from .policy import BasePolicy, PolicyWrapper
+"""Policy implementations are imported explicitly by Armory.
 
-
-__all__ = [
-    "BasePolicy",
-    "Gr00tPolicy",
-    "PolicyWrapper",
-]
+Keeping this module lazy avoids importing the model stack before the selected backend is
+constructed.
+"""
